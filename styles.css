@@ -1,0 +1,188 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  /* margin-bottom: 10px; */
+  background-color: rgb(190, 246, 246);
+}
+
+.nav-div {
+  display: flex;
+  align-items: flex-end;
+}
+.nav-items {
+  margin: 5px;
+}
+.hero-section {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://img.freepik.com/free-photo/fuji-mountain-kawaguchiko-lake-morning-autumn-seasons-fuji-mountain-yamanachi-japan_335224-102.jpg?semt=ais_incoming&w=740&q=80");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+input {
+  height: 25px;
+  width: 200px;
+  padding: 5px;
+}
+.input-btn {
+  box-sizing: border-box;
+  padding: 3px;
+  background-color: rgb(206, 233, 134);
+}
+
+.main-content {
+  display: grid;
+  padding: 20px;
+  grid-template-areas:
+    "head  head head head"
+    "c1 c2 c3 c4"
+    "c1 c5 c5 c5"
+    "c1 c6 c6 c6"
+    "foot foot foot foot";
+}
+
+.main-content > .main-header {
+  display: flex;
+  grid-area: head;
+  background-color: rgb(241, 238, 238);
+  padding-top: 70px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 2px;
+  margin: 5px;
+  justify-content: space-between;
+}
+.main-content > .content1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-area: c1;
+  background-color: rgb(4, 70, 4);
+  padding: 50px;
+  margin: 5px;
+}
+.main-content > .content2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-area: c2;
+  background-color: rgb(38, 220, 38);
+  padding: 50px;
+  margin: 5px;
+}
+.main-content > .content3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-area: c3;
+  background-color: rgb(102, 236, 102);
+  padding: 50px;
+  margin: 5px;
+}
+.main-content > .content4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-area: c4;
+  background-color: rgb(174, 231, 174);
+  padding: 50px;
+  margin: 5px;
+}
+
+.main-content > .content5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-area: c5;
+  background-color: rgb(26, 148, 205);
+  padding: 50px;
+  margin: 5px;
+}
+.main-content > .content6 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-area: c6;
+  background-color: rgb(24, 47, 215);
+  padding: 50px;
+  margin: 5px;
+}
+.main-content > .main-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-area: foot;
+  background-color: bisque;
+  padding: 50px;
+  margin: 5px;
+}
+
+.next-div {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  margin: 10px;
+}
+
+.next-div-btn {
+  padding: 15px;
+  background-color: rgb(154, 200, 233);
+  border: none;
+}
+
+.page-btn {
+  padding: 15px;
+  border: none;
+}
+#btn1 {
+  background-color: rgb(154, 200, 233);
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  margin-top: 10px;
+  background-color: rgb(190, 246, 246);
+}
+
+.container {
+  display: flex;
+  gap: 250px;
+  justify-content: center;
+  align-items: center;
+}
+
+.about,
+.links {
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  gap: 20px;
+}
+.heading {
+  font-size: x-large;
+  color: black;
+}
+
+.about-content {
+  font-size: medium;
+}
+
+.copyright {
+  color: gray;
+}
+
+.link-content {
+  padding: 5px;
+}
